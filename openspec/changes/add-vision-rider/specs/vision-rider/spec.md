@@ -32,3 +32,16 @@ When a group's coverage ends before its vision rider goes live, the request MUST
 - **GIVEN** a rider request for a group that has not yet gone live
 - **WHEN** the group's coverage ends
 - **THEN** the request is cancelled and Fabrikam Vision Services is told to drop the group
+
+### Requirement: Partner file layout
+The vision rider plan MUST specify the partner's file layout. (Gap comparison row 2: Partner's file layout; move: Plan)
+
+#### Scenario: Plan specifies the partner's file layout
+- **GIVEN** a plan for the vision rider
+- **WHEN** the plan is prepared
+- **THEN** the plan MUST specify the partner's file layout
+
+#### Scenario: Plan omits the partner's file layout
+- **GIVEN** a plan for the vision rider
+- **WHEN** the plan does not specify the partner's file layout
+- **THEN** the plan MUST specify the partner's file layout
